@@ -208,3 +208,9 @@ p { margin: 0 0 1rem; }
 .hero-art .curve { inset: auto -14% 30% -14%; width: 128%; }
 .band .guide-list { padding-left: 0; }
 .band .guide-list li { margin-bottom: 0; }
+
+/* Press kit screenshots (already framed, so no .phone frame) */
+.press-shots { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); margin: 1.5rem 0 2rem; }
+.press-shots figure { margin: 0; }
+.press-shots img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); background: #0e1116; }
+.press-shots figcaption { color: var(--muted); font-size: 0.88rem; margin-top: 0.6rem; }
